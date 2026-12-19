@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/api/chat"
+  to = "https://nishproductions.pages.dev/nishaichat/free_ai/web/api"
+  status = 200
+  force = true
