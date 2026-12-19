@@ -1,5 +1,7 @@
 # Askly
 
-A static AI chat interface using the Nish Productions free streaming API and its `random:free` model selection. Conversations are saved in the browser's local storage; requests are sent directly to the external AI provider. Avoid sending sensitive information. Availability and rate limits depend on that provider.
+A static AI chat interface using the Nish Productions free streaming API and its `random:free` model selection. Conversations are saved in the browser's local storage; requests are sent to the external AI provider. Avoid sending sensitive information. Availability and rate limits depend on that provider.
 
-Serve these files on GitHub Pages or any static host. The browser must be allowed to access the external API by its CORS policy; if the provider does not allow the site's origin, a separate backend controlled by you will be required. No API key or build step is required.
+## Deploy on Netlify
+
+Connect this repository and select the branch containing the app. Leave the build command empty and set the publish directory to `.`. The Netlify redirect proxies `/api/chat` to the external streaming API; no API key or build step is required. Run locally with the Netlify CLI (`netlify dev`) to use that proxy.
